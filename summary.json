@@ -1,0 +1,166 @@
+{
+  "cleaning_log": {
+    "rows_raw": 510,
+    "duplicates_removed": 10,
+    "study_hours_outliers_set_missing": 6,
+    "statistics_outliers_capped": 7,
+    "missing_filled": {
+      "Attendance_Pct": 20,
+      "Study_Hours_Per_Week": 22,
+      "Math": 15,
+      "Python": 12,
+      "English": 10
+    },
+    "rows_clean": 500
+  },
+  "rows": 500,
+  "grade_counts": {
+    "D": 174,
+    "C": 166,
+    "B": 77,
+    "E": 69,
+    "F": 8,
+    "A": 6
+  },
+  "average_stats": {
+    "mean": 60.19,
+    "median": 59.8,
+    "mode": 60.0,
+    "variance": 94.79,
+    "std": 9.74,
+    "p25": 53.55,
+    "p50": 59.8,
+    "p75": 67.4,
+    "p90": 73.0
+  },
+  "numpy": {
+    "shape": [
+      500,
+      5
+    ],
+    "ndim": 2,
+    "reshaped_shape": [
+      50,
+      10,
+      5
+    ],
+    "mean_per_subject": {
+      "Math": 57.36,
+      "Python": 62.78,
+      "Statistics": 55.54,
+      "DBMS": 61.05,
+      "English": 64.24
+    },
+    "max_per_subject": {
+      "Math": 96.0,
+      "Python": 94.0,
+      "Statistics": 92.0,
+      "DBMS": 94.0,
+      "English": 100.0
+    },
+    "min_per_subject": {
+      "Math": 12.0,
+      "Python": 32.0,
+      "Statistics": 20.0,
+      "DBMS": 22.0,
+      "English": 31.0
+    },
+    "mean_per_student_first5": [
+      72.4,
+      59.8,
+      65.0,
+      54.4,
+      44.0
+    ],
+    "grace_capped_cells": 3,
+    "mean_before_grace": 60.19,
+    "mean_after_grace": 65.19,
+    "broadcast_row_vector_shape": [
+      500,
+      5
+    ]
+  },
+  "department_summary": {
+    "Mechanical": {
+      "students": 79,
+      "avg_marks": 61.78,
+      "avg_attendance": 79.47,
+      "pass_rate": 98.73
+    },
+    "ECE": {
+      "students": 94,
+      "avg_marks": 61.65,
+      "avg_attendance": 79.54,
+      "pass_rate": 98.94
+    },
+    "CS": {
+      "students": 159,
+      "avg_marks": 59.47,
+      "avg_attendance": 79.87,
+      "pass_rate": 98.74
+    },
+    "IT": {
+      "students": 119,
+      "avg_marks": 59.37,
+      "avg_attendance": 78.81,
+      "pass_rate": 96.64
+    },
+    "Commerce": {
+      "students": 49,
+      "avg_marks": 59.19,
+      "avg_attendance": 78.78,
+      "pass_rate": 100.0
+    }
+  },
+  "correlation": {
+    "Study_Hours_Per_Week": {
+      "Study_Hours_Per_Week": 1.0,
+      "Attendance_Pct": 0.067,
+      "Average": 0.798
+    },
+    "Attendance_Pct": {
+      "Study_Hours_Per_Week": 0.067,
+      "Attendance_Pct": 1.0,
+      "Average": 0.425
+    },
+    "Average": {
+      "Study_Hours_Per_Week": 0.798,
+      "Attendance_Pct": 0.425,
+      "Average": 1.0
+    }
+  },
+  "insights": {
+    "attendance_vs_average_corr": 0.425,
+    "study_hours_vs_average_corr": 0.798,
+    "avg_if_attendance_below_75": 55.51,
+    "avg_if_attendance_85_plus": 64.91,
+    "best_department": "Mechanical",
+    "best_department_avg": 61.78,
+    "weakest_department": "Commerce",
+    "weakest_department_avg": 59.19,
+    "weakest_subject": "Statistics",
+    "subject_means": {
+      "Statistics": 55.54,
+      "Math": 57.36,
+      "DBMS": 61.05,
+      "Python": 62.78,
+      "English": 64.24
+    },
+    "internet_avg": {
+      "No": 57.23,
+      "Yes": 60.83
+    },
+    "at_risk_count": 49,
+    "at_risk_avg_below_40": 8,
+    "at_risk_attendance_below_65": 46,
+    "at_risk_pct": 9.8,
+    "at_risk_by_department": {
+      "CS": 16,
+      "IT": 15,
+      "Commerce": 7,
+      "Mechanical": 6,
+      "ECE": 5
+    },
+    "pass_rate_pct": 98.4
+  }
+}
